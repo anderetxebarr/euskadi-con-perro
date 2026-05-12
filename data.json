@@ -1,0 +1,447 @@
+{
+  "official": {
+    "Turismo Euskadi - dog areas and beaches": "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html",
+    "Turismo Euskadi - dog-friendly routes": "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html",
+    "Turismo Euskadi - what to do with dogs": "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/que-hacer.html",
+    "Vitoria-Gasteiz City Council - off-leash dog areas": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_4a28a780_15ee5a8cd21__7dd6",
+    "Bilbao City Council - dog recreation areas": "https://www.bilbao.eus/cs/Satellite?cid=1279118430423&language=es&pagename=Bilbaonet%2FPage%2FBIO_contenidoFinal",
+    "Donostia / San Sebastián City Council - where dogs can be off leash": "https://www.donostia.eus/ataria/web/osasun-publikoa/animalien-ongizatea/non-aska-dezaket-txakurra"
+  },
+  "parks": [
+    [
+      "Miramón",
+      "Donostia / San Sebastián",
+      "Urban park",
+      "Parque Miramón, Donostia-San Sebastián",
+      "18:00-12:00",
+      "Keep your dog under control; check local signs.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Miramon+Donostia+San+Sebastian",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Lau Haizeta",
+      "Donostia / San Sebastián",
+      "Peri-urban park",
+      "Lau Haizeta, Donostia-San Sebastián",
+      "18:00-12:00",
+      "Check local map and signs.",
+      "https://www.google.com/maps/search/?api=1&query=Lau+Haizeta+Donostia+San+Sebastian",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Ametzagaina",
+      "Donostia / San Sebastián",
+      "Urban park",
+      "Parque Ametzagaina, Donostia-San Sebastián",
+      "18:00-12:00",
+      "Pick up waste and keep visual control.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Ametzagaina+Donostia+San+Sebastian",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Ulia",
+      "Donostia / San Sebastián",
+      "Hill / park",
+      "Monte Ulia, Donostia-San Sebastián",
+      "18:00-12:00",
+      "Check signs at access points.",
+      "https://www.google.com/maps/search/?api=1&query=Monte+Ulia+Donostia+San+Sebastian",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Urgull",
+      "Donostia / San Sebastián",
+      "Urban hill",
+      "Monte Urgull, Donostia-San Sebastián",
+      "Winter 18:00-12:00; summer 19:00-10:00",
+      "Specific schedule.",
+      "https://www.google.com/maps/search/?api=1&query=Monte+Urgull+Donostia+San+Sebastian",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Parque Casilda Iturrizar",
+      "Bilbao",
+      "Urban park",
+      "Parque Doña Casilda Iturrizar, Bilbao",
+      "Winter 19:00-11:00; summer 20:00-11:00",
+      "Signed dog recreation area.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Dona+Casilda+Iturrizar+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Parque Etxebarria",
+      "Bilbao",
+      "Urban park",
+      "Parque Etxebarria, Bilbao",
+      "Winter 19:00-11:00; summer 20:00-11:00",
+      "Potentially dangerous dogs may have restrictions.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Etxebarria+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Parque Europa",
+      "Bilbao",
+      "Urban park",
+      "Parque Europa, Bilbao",
+      "Winter 19:00-11:00; summer 20:00-11:00",
+      "Use signed areas only.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Europa+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Parque Miribilla",
+      "Bilbao",
+      "Urban park",
+      "Parque Miribilla, Bilbao",
+      "Winter 19:00-11:00; summer 20:00-11:00",
+      "Keep control and collect waste.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+Miribilla+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Jardines María de Maeztu",
+      "Vitoria-Gasteiz",
+      "Urban green area",
+      "Jardines María de Maeztu, Vitoria-Gasteiz",
+      "Check municipal map",
+      "Exception area; verify on municipal map.",
+      "https://www.google.com/maps/search/?api=1&query=Jardines+Maria+de+Maeztu+Vitoria+Gasteiz",
+      "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_4a28a780_15ee5a8cd21__7dd6"
+    ],
+    [
+      "Parque de Arriaga",
+      "Vitoria-Gasteiz",
+      "Urban park",
+      "Parque de Arriaga, Vitoria-Gasteiz",
+      "Check municipal rules",
+      "Dogs generally need a lead unless the area is allowed.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+de+Arriaga+Vitoria+Gasteiz",
+      "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_4a28a780_15ee5a8cd21__7dd6"
+    ],
+    [
+      "Salburua - signed area",
+      "Vitoria-Gasteiz",
+      "Green Belt",
+      "Parque de Salburua, Vitoria-Gasteiz",
+      "Only signed areas",
+      "Dogs must be on lead in the Green Belt except signed areas.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+de+Salburua+Vitoria+Gasteiz",
+      "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_4a28a780_15ee5a8cd21__7dd6"
+    ],
+    [
+      "Zabalgana - signed area",
+      "Vitoria-Gasteiz",
+      "Green Belt",
+      "Parque de Zabalgana, Vitoria-Gasteiz",
+      "Only signed areas",
+      "Respect wildlife and signage.",
+      "https://www.google.com/maps/search/?api=1&query=Parque+de+Zabalgana+Vitoria+Gasteiz",
+      "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_4a28a780_15ee5a8cd21__7dd6"
+    ]
+  ],
+  "beaches": [
+    [
+      "Hondarribia",
+      "Hondarribia",
+      "Gipuzkoa",
+      "16 Sep - 14 Jun",
+      "No time restriction indicated by Turismo Euskadi outside that period",
+      "Playa de Hondarribia",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Hondarribia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Itzurun",
+      "Zumaia",
+      "Gipuzkoa",
+      "16 Sep - 14 Jun",
+      "No time restriction indicated by Turismo Euskadi outside that period",
+      "Playa de Itzurun, Zumaia",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Itzurun+Zumaia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "La Concha",
+      "Donostia / San Sebastián",
+      "Gipuzkoa",
+      "1 Oct - 31 May",
+      "No time restriction indicated outside that period",
+      "Playa de La Concha, Donostia",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+La+Concha+Donostia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Zurriola",
+      "Donostia / San Sebastián",
+      "Gipuzkoa",
+      "1 Oct - 31 May",
+      "No time restriction indicated outside that period",
+      "Playa de la Zurriola, Donostia",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+la+Zurriola+Donostia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Ondarreta",
+      "Donostia / San Sebastián",
+      "Gipuzkoa",
+      "1 Oct - 31 May",
+      "No time restriction indicated outside that period",
+      "Playa de Ondarreta, Donostia",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Ondarreta+Donostia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Santiago and Lapari",
+      "Deba",
+      "Gipuzkoa",
+      "1 Oct - 31 May",
+      "No time restriction indicated by Turismo Euskadi",
+      "Playa de Santiago, Deba",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Santiago+Deba",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Zarautz",
+      "Zarautz",
+      "Gipuzkoa",
+      "Easter - 12 Oct",
+      "21:00-06:00 according to Turismo Euskadi",
+      "Playa de Zarautz",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Zarautz",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Gaztetape and Malkorbe",
+      "Getaria",
+      "Gipuzkoa",
+      "Easter - 14 Oct",
+      "21:00-06:00 according to Turismo Euskadi",
+      "Playa de Malkorbe, Getaria",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Malkorbe+Getaria",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Antilla",
+      "Orio",
+      "Gipuzkoa",
+      "Easter - 1 Oct",
+      "21:00-06:00 according to Turismo Euskadi",
+      "Playa de Antilla, Orio",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Antilla+Orio",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Ereaga, Arrigunaga and Las Arenas",
+      "Getxo",
+      "Bizkaia",
+      "1 Oct - 30 Apr",
+      "18:00-11:00 according to Turismo Euskadi",
+      "Playa de Ereaga, Getxo",
+      "https://www.google.com/maps/search/?api=1&query=Playa+de+Ereaga+Getxo",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ],
+    [
+      "Arrietara-Atxabiribil and Barinatxe",
+      "Sopela",
+      "Bizkaia",
+      "1 Jun - 30 Sep",
+      "20:00-09:30 according to Turismo Euskadi",
+      "Playa Barinatxe, Sopela",
+      "https://www.google.com/maps/search/?api=1&query=Playa+Barinatxe+Sopela",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/info_practica-zonas.html"
+    ]
+  ],
+  "routes": [
+    [
+      "San Sebastián hills",
+      "Donostia",
+      "Monte Ulia / Urgull area",
+      "Hill / coast",
+      "https://www.google.com/maps/search/?api=1&query=Montes+de+San+Sebastian+Donostia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "San Sebastián seafront walk",
+      "Donostia",
+      "Paseo de La Concha Donostia",
+      "Urban walk",
+      "https://www.google.com/maps/search/?api=1&query=Paseo+de+La+Concha+Donostia",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Mount Artxanda",
+      "Bilbao",
+      "Monte Artxanda Bilbao",
+      "Viewpoint / hill",
+      "https://www.google.com/maps/search/?api=1&query=Monte+Artxanda+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Bilbao riverside walk",
+      "Bilbao",
+      "Ría de Bilbao",
+      "Urban walk",
+      "https://www.google.com/maps/search/?api=1&query=Ria+de+Bilbao",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Salburua and Green Belt",
+      "Vitoria-Gasteiz",
+      "Parque de Salburua Vitoria-Gasteiz",
+      "Green Belt",
+      "https://www.google.com/maps/search/?api=1&query=Parque+de+Salburua+Vitoria+Gasteiz",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Zarautz to Getaria coastal walk",
+      "Basque coast",
+      "Zarautz to Getaria",
+      "Coast",
+      "https://www.google.com/maps/search/?api=1&query=Paseo+Zarautz+Getaria",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Urola Greenway",
+      "Gipuzkoa inland",
+      "Via Verde del Urola Gipuzkoa",
+      "Greenway",
+      "https://www.google.com/maps/search/?api=1&query=Via+Verde+del+Urola+Gipuzkoa",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ],
+    [
+      "Urdaibai Biosphere Reserve",
+      "Basque coast",
+      "Urdaibai",
+      "Nature",
+      "https://www.google.com/maps/search/?api=1&query=Reserva+de+la+Biosfera+de+Urdaibai",
+      "https://turismo.euskadi.eus/contenidos/informacion/euskadi_con_perros/es_def/planes-rutas.html"
+    ]
+  ],
+  "languages": [
+    [
+      "es",
+      "🇪🇸",
+      "Español"
+    ],
+    [
+      "en",
+      "🇬🇧",
+      "English"
+    ],
+    [
+      "fr",
+      "🇫🇷",
+      "Français"
+    ],
+    [
+      "de",
+      "🇩🇪",
+      "Deutsch"
+    ],
+    [
+      "it",
+      "🇮🇹",
+      "Italiano"
+    ],
+    [
+      "pt",
+      "🇵🇹",
+      "Português"
+    ],
+    [
+      "nl",
+      "🇳🇱",
+      "Nederlands"
+    ],
+    [
+      "no",
+      "🇳🇴",
+      "Norsk"
+    ],
+    [
+      "bg",
+      "🇧🇬",
+      "Български"
+    ],
+    [
+      "hr",
+      "🇭🇷",
+      "Hrvatski"
+    ],
+    [
+      "cs",
+      "🇨🇿",
+      "Čeština"
+    ],
+    [
+      "da",
+      "🇩🇰",
+      "Dansk"
+    ],
+    [
+      "et",
+      "🇪🇪",
+      "Eesti"
+    ],
+    [
+      "fi",
+      "🇫🇮",
+      "Suomi"
+    ],
+    [
+      "el",
+      "🇬🇷",
+      "Ελληνικά"
+    ],
+    [
+      "hu",
+      "🇭🇺",
+      "Magyar"
+    ],
+    [
+      "ga",
+      "🇮🇪",
+      "Gaeilge"
+    ],
+    [
+      "lv",
+      "🇱🇻",
+      "Latviešu"
+    ],
+    [
+      "lt",
+      "🇱🇹",
+      "Lietuvių"
+    ],
+    [
+      "mt",
+      "🇲🇹",
+      "Malti"
+    ],
+    [
+      "pl",
+      "🇵🇱",
+      "Polski"
+    ],
+    [
+      "ro",
+      "🇷🇴",
+      "Română"
+    ],
+    [
+      "sk",
+      "🇸🇰",
+      "Slovenčina"
+    ],
+    [
+      "sl",
+      "🇸🇮",
+      "Slovenščina"
+    ],
+    [
+      "sv",
+      "🇸🇪",
+      "Svenska"
+    ]
+  ]
+}
